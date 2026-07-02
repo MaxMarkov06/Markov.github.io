@@ -1,9 +1,146 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Portfolio</title>
-  </head>
-  <body>
-    <p>Это мое первое портфолио</p>
-  </body>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Максим Марков</title>
+    <style>
+        /* Основные настройки страницы */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Шапка сайта */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Контейнер для контента */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Секции */
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #3498db;
+            display: inline-block;
+            padding-bottom: 5px;
+            color: #2c3e50;
+        }
+
+        /* Список навыков (стилизация) */
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            background: #ecf0f1;
+            margin: 5px 0;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+        }
+
+        /* Кнопка связи */
+        .contact-btn {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .contact-btn:hover {
+            background-color: #2980b9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <h1>Максим Марков</h1>
+        <p class="subtitle">Студент МиВЛГУ, группа ПМИ-125</p>
+    </header>
+
+    <!-- Основной контент -->
+    <div class="container">
+        
+        <!-- О себе -->
+        <section>
+            <h2>Обо мне</h2>
+            <p>Привет! Меня зовут Максим Марков. Я студент института МиВЛГУ, обучаюсь по направлению Прикладная математика и информатика (группа ПМИ-125). Увлекаюсь веб-разработкой, алгоритмами и изучением новых технологий. Стремлюсь применять теоретические знания на практике и создавать полезные проекты.</p>
+        </section>
+
+        <!-- Навыки (пример, можно менять) -->
+        <section>
+            <h2>Мои навыки</h2>
+            <ul>
+                <li>HTML / CSS</li>
+                <li>Основы JavaScript</li>
+                <li>Алгоритмы и структуры данных</li>
+                <li>Работа с Git</li>
+            </ul>
+        </section>
+
+        <!-- Проекты (заглушка) -->
+        <section>
+            <h2>Проекты</h2>
+            <p>Здесь будут ссылки на мои учебные и личные проекты (GitHub, демо-версии).</p>
+            <!-- Пример ссылки на проект -->
+            <!-- <a href="#" class="contact-btn">Посмотреть проект</a> -->
+        </section>
+
+        <!-- Контакты -->
+        <section>
+            <h2>Связаться со мной</h2>
+            <p>Если у вас есть предложения о стажировке, проектах или просто хотите пообщаться — пишите!</p>
+            <a href="mailto:email@example.com" class="contact-btn">Написать на почту</a>
+        </section>
+
+    </div>
+
+    <!-- Подвал -->
+    <footer>
+        <p>&copy; 2023 Портфолио Максима Маркова. Все права защищены.</p>
+    </footer>
+
+</body>
 </html>
